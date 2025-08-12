@@ -203,7 +203,6 @@
   (match (map-get? user-profiles { user-address: user })
     profile (ok (get balance profile))
     err-user-not-found))
-
 ;; Get payment history
 (define-read-only (get-payment-details (payment-id uint))
   (map-get? payment-history { payment-id: payment-id }))
