@@ -141,7 +141,6 @@
     (asserts! (>= amount (var-get min-payment-amount)) err-invalid-amount)
     (asserts! (<= amount (get payment-limit sender-profile)) err-invalid-amount)
     (asserts! (>= (get balance sender-profile) amount) err-insufficient-balance)
-    
     ;; Transfer STX to merchant
     (try! (as-contract (stx-transfer? amount tx-sender (get address merchant-info))))
     
