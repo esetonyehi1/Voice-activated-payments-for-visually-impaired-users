@@ -79,7 +79,6 @@
           (merge current-profile { balance: (+ (get balance current-profile) amount) }))
         (ok amount))
       err-invalid-amount)))
-
 ;; Process voice-activated payment
 (define-public (voice-payment 
   (recipient-nickname (string-ascii 50)) 
