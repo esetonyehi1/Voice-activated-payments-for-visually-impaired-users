@@ -123,7 +123,6 @@
         
         (var-set payment-counter payment-id)
         (ok payment-id)))))
-
 ;; Pay to merchant by name (accessibility feature)
 (define-public (pay-merchant 
   (merchant-name (string-ascii 50)) 
