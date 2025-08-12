@@ -163,7 +163,6 @@
     
     (var-set payment-counter payment-id)
     (ok payment-id)))
-
 ;; Register merchant (admin function)
 (define-public (register-merchant 
   (merchant-name (string-ascii 50)) 
