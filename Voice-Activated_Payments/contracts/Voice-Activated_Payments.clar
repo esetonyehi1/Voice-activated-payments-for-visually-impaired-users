@@ -178,7 +178,6 @@
         category: category
       })
     (ok true)))
-
 ;; Withdraw funds
 (define-public (withdraw-funds (amount uint))
   (let 
