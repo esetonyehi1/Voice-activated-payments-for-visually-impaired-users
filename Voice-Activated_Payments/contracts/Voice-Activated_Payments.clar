@@ -66,7 +66,6 @@
       { nickname: nickname }
       { user-address: user })
     (ok true)))
-
 ;; Add funds to user account
 (define-public (add-funds (amount uint))
   (let 
